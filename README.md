@@ -4,7 +4,7 @@ Daily driving Linux since 2008. I work across the whole stack: Linux systems, Dj
 
 - 🛠️ **Tech Stack:** Python, Django, PostgreSQL, Docker, Linux (Ubuntu), Bash, Git/GitHub Actions, Hetzner, OCI, AWS
 - 🚀 **Featured Projects:** ERP · Fintech Wallet · Real time Social · KVM Automation (links below)
-- 📫 **Contact:** [samuraitito313@tuta.io](mailto:samuraitito313@tuta.io) | [MyWebsite](https://amw.work.gd)
+- 📫 **Contact:** [st313@tuta.io](mailto:st313@tuta.io) | [MyWebsite](https://amw.work.gd)
 
 ---
 
